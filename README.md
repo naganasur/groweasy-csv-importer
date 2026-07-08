@@ -8,9 +8,13 @@ Built for the GrowEasy Software Developer assignment.
 
 ## Live Links
 
-- **Hosted app:** _add your deployed frontend URL here_
-- **Backend API:** _add your deployed backend URL here_
-- **GitHub repo:** _add your repo URL here_
+## Live Links
+
+- **Hosted app:** https://groweasy-csv-importer-eight-theta.vercel.app
+- **Backend API:** https://groweasy-csv-importer-br9h.onrender.com
+- **GitHub repo:** https://github.com/naganasur/groweasy-csv-importer
+
+> Note: the backend runs on Render's free tier, which spins down after ~15 minutes of inactivity. The very first request after idle time can take 30-50 seconds while it wakes back up — this is expected, not a bug.
 
 ## How it works
 
